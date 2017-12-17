@@ -10,3 +10,4 @@ df is short for dataframe
 | `df.set_index(index)` | `set_index(df, index)` |
 | `df.columns`  | `columns(df)`  |
 | `df.index`  | `index(df)`  |
+| ` df.drop("c")` | `Pandas.drop(df, "c")` |
