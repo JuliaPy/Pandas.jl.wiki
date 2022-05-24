@@ -11,3 +11,4 @@ df is short for dataframe
 | `df.columns`  | `columns(df)`  |
 | `df.index`  | `index(df)`  |
 | ` df.drop("c")` | `Pandas.drop(df, "c")` |
+| `df.copy(deep=False)` | `Pandas.copy(df, deep=false)` |
